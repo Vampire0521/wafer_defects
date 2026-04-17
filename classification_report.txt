@@ -1,0 +1,16 @@
+Overall Test Accuracy: 0.9169
+
+              precision    recall  f1-score   support
+
+      Center      0.912     0.913     0.912       859
+       Donut      0.785     0.856     0.819       111
+    Edge-Loc      0.894     0.923     0.908      1038
+   Edge-Ring      0.986     0.977     0.982      1936
+         Loc      0.824     0.768     0.795       719
+   Near-full      0.784     0.967     0.866        30
+      Random      0.857     0.902     0.879       173
+     Scratch      0.874     0.903     0.888       238
+
+    accuracy                          0.917      5104
+   macro avg      0.865     0.901     0.881      5104
+weighted avg      0.917     0.917     0.917      5104

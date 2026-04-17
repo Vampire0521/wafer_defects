@@ -1,0 +1,23 @@
+# ── Raw & processed datasets (too large for GitHub) ──
+LSWMD.pkl
+wafer_processed.npz
+wafer_split.npz
+
+# ── Large ensemble model weights ──
+ensemble_resnet18.pth
+ensemble_resnet34.pth
+ensemble_efficientnet.pth
+
+# ── Python cache ──
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ── Virtual environment ──
+venv/
+.venv/
+env/
+
+# ── IDE ──
+.vscode/
+.idea/
